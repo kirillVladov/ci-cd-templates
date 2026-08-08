@@ -35,7 +35,7 @@ on:
         required: true
       # Строка подключения к БД (go-migrate использует ее напрямую)
       DB_URL:
-        required: true
+        required: false
 
 
 env:
